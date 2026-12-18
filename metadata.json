@@ -1,0 +1,8 @@
+{
+  "name": "IssuePilot AI",
+  "description": "Intelligent GitHub issue triage and prioritization dashboard for open-source maintainers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
